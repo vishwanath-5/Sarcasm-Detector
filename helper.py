@@ -2,9 +2,9 @@ import torch
 import pickle
 from transformers import AutoTokenizer
 
-model = pickle.load(open('model1.pkl', 'rb'))
+model = pickle.load(open('model5.pkl', 'rb'))
 
-tokenizer = pickle.load(open('tokenizer.pkl', 'rb'))
+tokenizer = pickle.load(open('tokenizer5.pkl', 'rb'))
 
 def predict(text):
     model.eval()
