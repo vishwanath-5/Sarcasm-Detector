@@ -4,7 +4,7 @@ from model import MyModel
 sys.modules['__main__'].MyModel = MyModel
 import helper
 
-st.title('Sarcasm Detector')
+st.title('Sarcastic News Headlines Detector')
 
 text = st.text_input("Please Enter the text: ", "")
 

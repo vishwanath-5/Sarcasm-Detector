@@ -4,7 +4,7 @@ from transformers import AutoTokenizer
 
 model = pickle.load(open('model1.pkl', 'rb'))
 
-tokenizer = AutoTokenizer.from_pretrained("google-bert/bert-base-uncased")
+tokenizer = pickle.load(open('tokenizer.pkl', 'rb'))
 
 def predict(text):
     model.eval()
